@@ -1,0 +1,21 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+httpx>=0.27.0
+python-multipart>=0.0.12
+
+# AI + LLM
+litellm>=1.55.0
+
+# PDF extraction
+PyMuPDF>=1.24.0
+pypdf>=5.0.0
+
+# Optional: Whisper transcription
+# openai-whisper==20240930
+
+# Text processing
+# langchain-text-splitters==0.3.0  # Use our custom implementation for zero deps
+
+# Environment
+python-dotenv==1.0.1
